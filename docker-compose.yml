@@ -1,0 +1,28 @@
+# Two containers that work together:
+#   1) ollama  -> runs the free local LLM (no API key needed)
+#   2) agent   -> our FastAPI + LangChain app that talks to ollama
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama   # keeps the downloaded model between restarts
+    restart: unless-stopped
+
+  agent:
+    build: .
+    container_name: agent
+    ports:
+      - "8000:8000"
+    environment:
+      # 'ollama' here is the service name above — Docker resolves it to that container
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=qwen2.5:3b
+    depends_on:
+      - ollama
+    restart: unless-stopped
+
+volumes:
+  ollama_data:

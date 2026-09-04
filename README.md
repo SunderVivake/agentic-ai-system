@@ -1,10 +1,33 @@
 # Beginner LangChain AI Agent (No API Key) — FastAPI + Docker + EC2
 
+[![LangChain](https://img.shields.io/badge/LangChain-0.3.7-1C3C3C?logo=langchain&logoColor=white)](https://python.langchain.com)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![Ollama](https://img.shields.io/badge/Ollama-local%20LLM-000000?logo=ollama&logoColor=white)](https://ollama.com)
+[![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900?logo=amazonec2&logoColor=white)](https://aws.amazon.com/ec2/)
+[![No API Key](https://img.shields.io/badge/API%20key-not%20required-brightgreen)](#)
+[![Video Walkthrough](https://img.shields.io/badge/YouTube-Watch%20the%20walkthrough-FF0000?logo=youtube&logoColor=white)](https://youtu.be/PJPieYv8eVM)
+
+> Build and deploy your own AI agent from scratch — **no OpenAI key, no cloud LLM bills**.
+> A local Ollama model does the thinking, 5 plain-Python tools do the work, FastAPI serves
+> it as a web chat, and Docker Compose ships the whole thing to an EC2 box in minutes.
+
 A **complete, beginner-friendly AI agent** built with **LangChain**.
 It needs **no paid API key** because the "brain" (the LLM) runs **locally with
 [Ollama](https://ollama.com)**. It is served over the web with **FastAPI** and
 runs entirely in **Docker containers**, so you can deploy it on an **AWS EC2**
 instance in minutes.
+
+---
+
+## 🎥 Video walkthrough
+
+Watch the full build-and-deploy walkthrough on YouTube:
+
+[![Watch the walkthrough on YouTube](https://img.youtube.com/vi/PJPieYv8eVM/maxresdefault.jpg)](https://youtu.be/PJPieYv8eVM)
+
+▶️ **https://youtu.be/PJPieYv8eVM**
 
 ---
 
